@@ -4,7 +4,7 @@
 version: "3.8"
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_USER: payments_test
       POSTGRES_PASSWORD: payments_test
